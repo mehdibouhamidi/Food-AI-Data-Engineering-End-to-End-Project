@@ -1,7 +1,7 @@
 # Food delivery AI Data Engineering — End-to-End Project
 
 
-A complete batch data pipeline that takes Zomato-style food delivery data from raw CSVs all the way to AI-powered analytics:
+A complete batch data pipeline that takes food delivery data from raw CSVs all the way to AI-powered analytics:
 
 **Food Delivery Dataset → Amazon S3 → Snowflake → dbt → Airflow → AI (OpenAI)**
 
